@@ -1,0 +1,124 @@
+/* PD Digital Gift Wrap & Gift Message — Frontend Styles */
+
+.pdgw-box {
+	margin: 16px 0;
+	padding: 14px 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background-color: #fafafa;
+	transition: opacity 0.15s ease;
+}
+
+.pdgw-box.is-updating {
+	opacity: 0.72;
+}
+
+.pdgw-toggle {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+	margin: 0;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.pdgw-checkbox {
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	flex-shrink: 0;
+	cursor: pointer;
+}
+
+.pdgw-thumb {
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border-radius: 6px;
+	border: 1px solid #dcdcde;
+	flex-shrink: 0;
+}
+
+.pdgw-toggle-text {
+	flex: 1 1 auto;
+}
+
+.pdgw-fee-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background-color: #ece6f6;
+	color: #4f2d7f;
+	font-size: 0.85em;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.pdgw-message-wrap {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #e5e5e7;
+}
+
+.pdgw-message-label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 0.9em;
+	font-weight: 500;
+}
+
+.pdgw-textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 8px 10px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	font-family: inherit;
+	font-size: 0.95em;
+	line-height: 1.45;
+	resize: vertical;
+	background-color: #ffffff;
+}
+
+.pdgw-textarea:focus {
+	outline: 2px solid #7f54b3;
+	outline-offset: 1px;
+	border-color: #7f54b3;
+}
+
+.pdgw-char-counter {
+	margin-top: 4px;
+	font-size: 0.8em;
+	color: #646970;
+	text-align: right;
+}
+
+.pdgw-saving-indicator {
+	font-style: italic;
+}
+
+/* Thank You & My Account Order Details Card */
+.pdgw-order-details {
+	margin: 24px 0;
+}
+
+.pdgw-order-details-card {
+	padding: 14px 18px;
+	border: 1px solid #e2e4e7;
+	border-left: 4px solid #7f54b3;
+	border-radius: 4px;
+	background-color: #fafafa;
+}
+
+.pdgw-order-details-status {
+	margin: 0 0 8px;
+}
+
+.pdgw-order-details-message blockquote {
+	margin: 6px 0 0;
+	padding: 8px 12px;
+	border-left: 3px solid #dcdcde;
+	background-color: #ffffff;
+	font-style: italic;
+}
